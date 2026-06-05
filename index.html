@@ -20,11 +20,11 @@
         if (p1) { p1.style.display = "none"; p1.classList.add("page-hidden"); }
       });
       // Inject a style tag immediately to hide page1 before DOMContentLoaded
-      document.write('<style>#page1{display:none!important}</style>');
+      document.write('<style id="tempHidePage1">#page1{display:none!important}</style>');
     }
     // Skip loader immediately to avoid flash when returning from memories
     if (searchParams.get("noloader") === "1") {
-      document.write('<style>#pageLoader{display:none!important}</style>');
+      document.write('<style id="tempHideLoader">#pageLoader{display:none!important}</style>');
     }
   </script>
 </head>
